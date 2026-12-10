@@ -164,6 +164,18 @@
   },
   {
     "type": "news",
+    "id": "Macs_Secret_Ingredient_Unsolicited_Home_Chef_Servi_47be9623",
+    "title": "Mac's Secret Ingredient: Unsolicited Home Chef Service Unveiled",
+    "excerpt": "Apple introduces Unsolicited Home Chef Service on MacBook.",
+    "content": "According to sources, in a shocking turn of events, tech giant Apple has announced a new feature for its popular MacBook lineup. Known as the Unsolicited Home Chef Service, this innovative addition aims to revolutionize users' cooking experience.\n\nThe service, which will be activated by default upon purchasing a new MacBook, will randomly select recipes from renowned chefs and send them directly to your device. With the precision of a Gordon Ramsay critique and the finesse of a Jamie Oliver tutorial, these recipes will guide you through the culinary process, step by step.\n\nHowever, the catch is, you might not want to be cooking that particular dish. For instance, one user reported receiving a recipe for a venison Wellington, complete with a homemade puff pastry, while his pet cat looked on eagerly.\n\nApple representatives, when asked about the potential for unwanted recipes, insisted that the service was designed to expand users' culinary horizons and promote exploration in the kitchen. They also hinted at potential future integrations with popular food delivery services, allowing users to order their recipes directly.\n\nOriginal article: [LawfulRAT turns your Mac into a hidden remote workstation](https://www.computerworld.com/article/4258478/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation-2.html)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Macs_Secret_Ingredient_Unsolicited_Home_Chef_Servi_47be9623.webp",
+    "published_at": "2026-12-10T12:38:54.264826",
+    "category": "Tech",
+    "original_link": "https://www.computerworld.com/article/4258478/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation-2.html",
+    "author": "Trans-sister"
+  },
+  {
+    "type": "news",
     "id": "Apple_Fights_Back_EU_Rules_Strangling_Thriving_Str_f4da0e2e",
     "title": "Apple Fights Back: EU Rules Strangling Thriving Streaming Giants",
     "excerpt": "Apple challenges EU with streaming industry lawsui.",
@@ -13391,17 +13403,5 @@
     "category": "Tech",
     "original_link": "https://www.technologyreview.com/2025/09/25/1124050/fusion-future-funding/",
     "author": "Junk Heap"
-  },
-  {
-    "type": "news",
-    "id": "Apple_Unveils_Preview_App_For_iPhone_Redefining_Ea_72a7531f",
-    "title": "Apple Unveils Preview App For iPhone, Redefining Early Access",
-    "excerpt": "Apple's newest miracle: Your phone can see a PDF.",
-    "content": "The technological titans at [Apple](https://www.apple.com/) have once again redefined the very fabric of digital interaction, this time by generously bestowing upon their most ardent users the unprecedented ability to... preview documents on their iPhones. Yes, after a mere seventeen years of iterative hardware refinement and several generations of pocket-sized supercomputers, the visionary engineers in Cupertino have deemed their mobile devices finally capable of displaying, nay, *peeking* at files without the need for a separate, fully-fledged computer.\n\nSources close to the development — likely in hushed tones, behind soundproofed, artisanal oak doors — suggest this monumental leap in functionality, slated for [iOS](https://en.wikipedia.org/wiki/IOS) 26, will finally integrate the lauded desktop [Preview app](https://en.wikipedia.org/wiki/Preview_(macOS)) into the handheld ecosystem. One can only imagine the sheer complexity involved in porting such a foundational piece of software, a task previously reserved for devices with, you know, a mouse and keyboard. We eagerly await the next revolutionary feature: perhaps in 2040, the iPhone will finally allow us to *save* files to a user-accessible directory. The future, it seems, is always just around the corner, provided you're willing to wait for it.\n\nOriginal article: [The Mac's Preview App Is Finally Available on iPhone](https://lifehacker.com/tech/preview-app-on-ios-and-ipad?utm_medium=RSS)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Apple_Unveils_Preview_App_For_iPhone_Redefining_Ea_72a7531f.webp",
-    "published_at": "2025-09-26T10:14:43.345306",
-    "category": "Tech",
-    "original_link": "https://lifehacker.com/tech/preview-app-on-ios-and-ipad?utm_medium=RSS",
-    "author": "Clanker"
   }
 ]
