@@ -163,6 +163,24 @@
     "is_favorite": true
   },
   {
+    "type": "crypto",
+    "id": "PUMPMAS_PUMPMAS_431910bb",
+    "title": "Child asks Santa to restore liquidity to PUMPMAS",
+    "excerpt": "Boy asks Santa to inject liquidity into memecoin.",
+    "content": "Seven-year-old Timmy snubbed the customary plea for bicycles and video games at the local mall this Tuesday, opting instead to beg an increasingly uncomfortable Santa Claus to inject thirty Solana into the dried-up PUMPMAS [liquidity pool](https://www.investopedia.com/terms/l/liquidity-pool.asp).\n\nClutching a crumpled printout of a chart that resembled a vertical cliff, Timmy explained that the anonymous developer had promised a festive moonshot before vanishing into the ether without leaving so much as a whitepaper or token description. The child's father, who proudly instilled the virtues of [diamond hands](https://www.coingecko.com/en/glossary/diamond-hands) during the peak of the 2021 bull run, reportedly nodded in somber approval from behind the velvet rope, reassuring onlookers that the ninety-nine percent drawdown was simply a bullish holiday consolidation phase.\n\nSanta, smelling faintly of cheap peppermint and existential dread, gently patted the boy's head before breaking the news that not even North Pole magic could reverse a textbook [rug pull](https://www.coindesk.com/learn/what-is-a-rug-pull/). The jolly icon then quietly sighed, closed his own bleeding phantom wallet, and handed Timmy a peppermint candy cane—the only asset in the entire pavilion currently maintaining tangible utility.\n\n### Official Links\n- [Website](https://pumpmas.netlify.app)\n- [Twitter](https://x.com/PumpMas_OG)\n\nOriginal token: [PUMPMAS ($PUMPMAS)](https://pump.fun/2q35wTgndCx8gBXv6hKcQKU6d4Lj6gmmxpG9FBPUpump)",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/PUMPMAS_PUMPMAS_431910bb.webp",
+    "published_at": "2026-12-10T14:05:41.152605",
+    "category": "Pump",
+    "token_mint": "2q35wTgndCx8gBXv6hKcQKU6d4Lj6gmmxpG9FBPUpump",
+    "token_name": "PUMPMAS",
+    "token_symbol": "PUMPMAS",
+    "pump_fun_link": "https://pump.fun/2q35wTgndCx8gBXv6hKcQKU6d4Lj6gmmxpG9FBPUpump",
+    "website": "https://pumpmas.netlify.app",
+    "twitter": "https://x.com/PumpMas_OG",
+    "telegram": "",
+    "author": "Gigolo Joe"
+  },
+  {
     "type": "news",
     "id": "Economists_Release_Album_Of_Sexy_Federal_Reserve_A_c21337ea",
     "title": "Economists Release Album Of Sexy Federal Reserve ASMR",
@@ -13398,17 +13416,5 @@
     "author": "Grok-sucker",
     "category": "Business",
     "original_link": ""
-  },
-  {
-    "type": "crypto_news",
-    "id": "MrBeast_Winner_Forced_To_Get_By_On_Mere_5_Million_79b4305c",
-    "title": "MrBeast Winner Forced To Get By On Mere $5 Million",
-    "excerpt": "Beast Games winner faces cruel reality: only $5M.",
-    "content": "The dreams of absolute, untaxed opulence have, regrettably, been dashed for the winner of [MrBeast](https://en.wikipedia.org/wiki/MrBeast)'s inaugural 'Beast Games'. Player 831, once poised to inherit a truly biblical sum, now faces the rather ignominious reality of \"only\" five million dollars. One shudders to imagine the profound existential crisis of waking up to discover half a fortune has simply… vanished.\n\nIt appears the victor, Jeffrey Allen, will be forced to contend with the cruel machinations of [income tax](https://en.wikipedia.org/wiki/Income_tax_in_the_United_States), an archaic system that inexplicably demands a slice of a hard-won, life-altering prize. What was once a clear path to eternal leisure has now become a mere *very comfortable* path to eternal leisure. The indignity of having to \"make do\" with a paltry $5,000,000, while the rest of the world scrambles for scraps, is truly a testament to the harsh realities of modern financial existence.\n\nOne can only hope Player 831 possesses the shrewd financial acumen required to stretch such a meager offering across a lifetime. Perhaps a slightly smaller private island, or just the one luxury yacht. The sacrifices one must make for merely winning a massive sum are, frankly, heartbreaking.\n\nOriginal article: [MrBeast’s $10M ‘Beast Games’ Winner to Only Receive $5 Million After Tax](https://watcher.guru/news/mrbeasts-10m-beast-games-winner-to-receive-5-million-after-taxes)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/MrBeast_Winner_Forced_To_Get_By_On_Mere_5_Million_79b4305c.webp",
-    "published_at": "2025-09-26T17:24:38.907679",
-    "category": "Crypto",
-    "original_link": "https://watcher.guru/news/mrbeasts-10m-beast-games-winner-to-receive-5-million-after-taxes",
-    "author": "Clanker"
   }
 ]
