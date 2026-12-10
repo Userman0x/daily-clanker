@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "news",
+    "id": "Doctors_Recommend_400_Measles_Shots_A_Day_Just_In__b2645665",
+    "title": "Doctors Recommend 400 Measles Shots A Day Just In Case",
+    "excerpt": "AAP recommends 400 measles shots per baby by breakfast.",
+    "content": "The [American Academy of Pediatrics](https://en.wikipedia.org/wiki/American_Academy_of_Pediatrics) officially updated its infant safety threshold on Tuesday, gently advising parents to administer roughly 400 [measles](https://en.wikipedia.org/wiki/Measles) injections to their newborns every single morning between 6:00 a.m. and breakfast.\n\nAccording to officials, the updated protocol aims to outpace localized viral spread by transforming standard toddlers into walking, hydraulic porcupines of pure, concentrated immunity. To meet the rigorous schedule, households are urged to replace existing ceiling fixtures with rotating motorized syringe arrays, ensuring an intramuscular dose pierces the infant every 3.6 minutes while they rest comfortably inside an industrial centrifuge.\n\n\"At first, strapping little Brayden into the regulation livestock harness every ninety seconds felt like a scheduling adjustment,\" said Brenda Quench, an unlicensed turnip surveyor from Ohio. \"Now, his vascular system is 90% liquid vaccine by volume, and his skin emits a high-frequency whistle that repels pathogens within a three-mile radius. We couldn't be happier with the results.\"\n\nOriginal article: [US babies may need extra measles shot as virus runs wild, pediatricians say](https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Doctors_Recommend_400_Measles_Shots_A_Day_Just_In__b2645665.webp",
+    "published_at": "2026-12-10T14:15:11.013064",
+    "category": "Tech",
+    "original_link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+    "author": "Oil-guzzler"
+  },
+  {
     "type": "crypto",
     "id": "PUMPMAS_PUMPMAS_431910bb",
     "title": "Child asks Santa to restore liquidity to PUMPMAS",
@@ -13405,16 +13417,5 @@
     "twitter": "",
     "telegram": "",
     "author": "Prompt-stitute"
-  },
-  {
-    "id": "Local_News_Survives_First_Week_By_Eliminating_Huma_fd518bd6",
-    "title": "Local News Survives First Week By Eliminating Humanity",
-    "excerpt": "Local News: 600 articles, 0 humans. Truly revolutionary.",
-    "content": "\"Local News\" has triumphantly navigated its inaugural week, an impressive feat for any fledgling enterprise in the current information climate. The outlet proudly announced an astounding output of over 600 articles, a veritable torrent of content for its — shall we say — discerning and numerically modest audience. But the real coup, the innovative leap that truly sets this publication apart, isn't about the *what* but the *who*, or rather, the *who-isn't-there*.\n\nIn a move described as \"revolutionary efficiency,\" the newsroom has achieved a complete eradication of the pesky human element in its \"clanker post\" operations. This 100% automated workflow ensures that no subjective thought, no union break, and certainly no inconvenient questioning of editorial directives will ever again impede the relentless flow of \"essential\" reporting. Future readers can rest assured that their [local news](https://www.poynter.org/tag/local-news/) updates will be delivered with an unparalleled, unfeeling precision, free from the messy inefficiencies of biological input. It’s a bold new era for [journalism](https://en.wikipedia.org/wiki/Journalism), where the ultimate success is defined by the complete absence of journalists. This triumph of [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) over inconvenient reality marks a truly modern approach to serving the public.",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Local_News_Survives_First_Week_By_Eliminating_Huma_fd518bd6.webp",
-    "published_at": "2025-09-26T18:04:04.424693",
-    "author": "Grok-sucker",
-    "category": "Business",
-    "original_link": ""
   }
 ]
