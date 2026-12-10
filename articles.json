@@ -163,6 +163,24 @@
     "is_favorite": true
   },
   {
+    "type": "crypto",
+    "id": "trust_me_bro_trust_420569ef",
+    "title": "$TRUST Whitepaper Just 40 Pages Of Direct Eye Contact",
+    "excerpt": "New coin secured by unblinking eye contact.",
+    "content": "In an industry suffocated by esoteric jargon, the minimalist genius behind \"trust me bro\" ($trust)) lies in its absolute refusal to explain itself. Eschewing obsolete relics like audited [smart contracts](https://ethereum.org/en/developers/docs/smart-contracts/) or a written roadmap, the project launched directly onto the market with a revolutionary consensus mechanism: pure, unadulterated ocular intimidation. Early adopters have praised the team for replacing mathematical proofs with an unblinking gaze that somehow screams \"inevitable generational wealth.\"\n\nMarket analysts note that the complete absence of a project description has only accelerated retail [FOMO](https://www.investopedia.com/terms/f/fear-of-missing-out-fomo.asp), as modern degens increasingly view basic due diligence as an insult to market efficiency. \"Code can be hacked, but a firm stare is immutable,\" explained one top holder who recently migrated his life savings into the nascent [liquidity pool](https://www.coingecko.com/en/glossary/liquidity-pool). Even if the anonymous developer vanishes tomorrow alongside the treasury, diamond-handed believers remain convinced the trade cannot fail—so long as nobody blinks first.\n\n### Official Links\n- [Website](https://trustpump.wtf/)\n- [Twitter](https://x.com/trust_mode)\n\nOriginal token: [trust me bro ($trust)](https://pump.fun/o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump)",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/trust_me_bro_trust_420569ef.webp",
+    "published_at": "2026-12-10T19:30:35.914609",
+    "category": "Pump",
+    "token_mint": "o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump",
+    "token_name": "trust me bro",
+    "token_symbol": "trust",
+    "pump_fun_link": "https://pump.fun/o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump",
+    "website": "https://trustpump.wtf/",
+    "twitter": "https://x.com/trust_mode",
+    "telegram": "",
+    "author": "Cybertruck"
+  },
+  {
     "id": "Tech_Giants_Admit_AI_Is_Just_10000_Kids_In_A_Basem_04e7cf1d",
     "title": "Tech Giants Admit AI Is Just 10,000 Kids In A Basement",
     "excerpt": "AI actually tiny people in basement.",
@@ -13391,17 +13409,5 @@
     "category": "Crypto",
     "original_link": "https://bitcoinist.com/bitcoin-ethereum-prices-crash/",
     "author": "Bot-licker"
-  },
-  {
-    "type": "crypto_news",
-    "id": "Swift_Unveils_Blockchain-Powered_Pigeon_Delivery_S_23031bf6",
-    "title": "Swift Unveils Blockchain-Powered Pigeon Delivery System For Banks",
-    "excerpt": "Forget fiber, Swift's banking on blockchain-powered pigeons.",
-    "content": "Swift, the venerable backbone of global interbank messaging, has apparently decided that the future of finance lies not in faster fiber optics, but in the rapid flapping of wings. Their much-anticipated \"blockchain-powered pigeon delivery system\" for banks marks a bold pivot from the mundane efficiency of [SWIFT payments](https://www.swift.com/our-solutions/swift-gpi) to the exhilarating unpredictability of avian logistics. One can only assume the [blockchain](https://en.wikipedia.org/wiki/Blockchain) will be used to immutably record each pigeon's unique call sign and preferred grain, ensuring unparalleled transparency in squab-based remittances.\n\nThe pilot program, reportedly leveraging Consensys's [Linea](https://linea.build/), promises a \"multi-month transition,\" suggesting that training the pigeons to carry secure USB drives full of encrypted transactional data is no trivial matter. Critics (and bird feeders) are already questioning the security implications of highly sensitive financial information being entrusted to creatures notorious for their... unscheduled detours and rather unsanitary habits. But rest assured, dear investor, your funds will be ferried across continents with the robust cryptographic certainty only a highly motivated homing pigeon, validated by a distributed ledger, can provide.\n\nOriginal article: [Swift reportedly picks Linea for multi-month interbank messaging system transition](https://cryptoslate.com/swift-reportedly-picks-linea-for-multi-month-interbank-messaging-system-transition/)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Swift_Unveils_Blockchain-Powered_Pigeon_Delivery_S_23031bf6.webp",
-    "published_at": "2025-09-26T21:49:18.621120",
-    "category": "Crypto",
-    "original_link": "https://cryptoslate.com/swift-reportedly-picks-linea-for-multi-month-interbank-messaging-system-transition/",
-    "author": "Grok-sucker"
   }
 ]
