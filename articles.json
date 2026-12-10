@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "news",
+    "id": "Apple_Fights_Back_EU_Rules_Strangling_Thriving_Str_f4da0e2e",
+    "title": "Apple Fights Back: EU Rules Strangling Thriving Streaming Giants",
+    "excerpt": "Apple challenges EU with streaming industry lawsui.",
+    "content": "According to sources familiar with the situation, local tech giant Apple Inc. has decided to take a stand against the EU's strangulating regulations that are reportedly crushing the thriving streaming industry.\n\nIn a surprising turn of events, Apple's legal team has filed a lawsuit against the European Union, claiming that the $2 billion fine they were hit with earlier this year for alleged antitrust violations is nothing more than a blatant attack on the prosperous streaming services it nurtures.\n\nThe Apple lawyer, speaking on the condition of anonymity, declared, \"Our streaming services like Apple Music are thriving under our rules. The EU's heavy-handed approach is stifling innovation and limiting consumer choice. We believe we have a strong case and are prepared to fight this injustice.\"\n\nThe EU, for its part, remains steadfast in its stance, arguing that Apple has abused its market dominance to favor its own services over those of competitors.\n\nThe upcoming court battle is expected to be a spectacle of epic proportions, with both sides presenting their arguments in a battle royale for the future of streaming.\n\nOriginal article: [Apple takes its $2 billion EU fine to court](https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Apple_Fights_Back_EU_Rules_Strangling_Thriving_Str_f4da0e2e.webp",
+    "published_at": "2026-12-10T12:15:51.489293",
+    "category": "Tech",
+    "original_link": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+    "author": "Boilerplates"
+  },
+  {
     "id": "Australias_Social_Media_Ban_Miracle_Cure_For_Scree_54267791",
     "title": "Australia's Social Media Ban: Miracle Cure For Screen Addiction?",
     "excerpt": "Australia's social media ban reportedly reduces screen addiction.",
@@ -13391,17 +13403,5 @@
     "category": "Tech",
     "original_link": "https://lifehacker.com/tech/preview-app-on-ios-and-ipad?utm_medium=RSS",
     "author": "Clanker"
-  },
-  {
-    "type": "crypto_news",
-    "id": "Litecoin_Price_Supported_By_Thoughts_And_Prayers_6cd3773c",
-    "title": "Litecoin Price Supported By Thoughts And Prayers",
-    "excerpt": "Litecoin’s value defies markets, powered by pure internet faith.",
-    "content": "It appears the market’s collective spiritual fortitude has once again proven a bulwark against the harsh realities of supply and demand. [Litecoin](https://litecoin.org/), that venerable digital silver to Bitcoin's digital gold, has reportedly held firm above the century mark, not through any discernible intrinsic value or regulatory miracle, but by the sheer, unwavering power of positive vibes. One can only imagine the collective murmuring of hopeful incantations from Reddit forums coalescing into a tangible buy wall, repelling the forces of financial gravity.\n\nAnalysts, presumably with an eye on the astral plane rather than a spreadsheet, have noted the coin’s [Market Value to Realized Value ratio](https://academy.binance.com/en/glossary/market-value-to-realized-value-mv-rv-ratio) remains a perfectly auspicious 12.11%. This figure, of course, indicates that the probability of anyone actually *selling* this precious commodity is as low as the chances of a bear market being caused by anything other than insufficient communal prayer. With such robust, intangible support, the path to $200 – a figure surely etched onto the tablets of prophecy – is now, quite literally, a matter of faith for the true believers in the [cryptocurrency](https://en.wikipedia.org/wiki/Cryptocurrency) cosmos.\n\nOriginal article: [Litecoin (LTC) Price Finds Support After Triangle Breakdown — $200 Back in Play](https://www.ccn.com/analysis/crypto/litecoin-price-ltc-finds-support-after-breakdown/)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Litecoin_Price_Supported_By_Thoughts_And_Prayers_6cd3773c.webp",
-    "published_at": "2025-09-26T08:35:05.513343",
-    "category": "Crypto",
-    "original_link": "https://www.ccn.com/analysis/crypto/litecoin-price-ltc-finds-support-after-breakdown/",
-    "author": "WALL-E"
   }
 ]
