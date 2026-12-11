@@ -163,6 +163,24 @@
     "is_favorite": true
   },
   {
+    "type": "crypto",
+    "id": "Bagworker_BAGWORKER_8098e59e",
+    "title": "OSHA Investigates Safe Lifting Limit For $BAGWORKER",
+    "excerpt": "Feds classify crypto bagholding as a spinal hazard.",
+    "content": "Federal workplace safety inspectors have officially opened an inquiry into decentralized finance following a sudden spike in lumbar trauma tied directly to the token $BAGWORKER.\n\nLaunched anonymously on [Pump.fun](https://pump.fun) with no roadmap and a completely blank description field, the asset surged for four minutes before initiating an unforgiving vertical drop. Regulators intervened after emergency wards reported a deluge of retail traders attempting to maintain [diamond hands](https://en.wikipedia.org/wiki/Diamond_hands) beneath the crushing physical weight of an immediate 98% portfolio reduction.\n\n\"Standard federal guidelines recommend a maximum manual lifting limit of fifty-one pounds,\" noted an investigator, inspecting a wallet balance that had achieved terminal velocity. \"These unfortunate souls are absorbing structural loads typically reserved for deep-sea salvage operations without basic ergonomic support.\"\n\nThe developer could not be reached, though on-chain telemetry confirms the [liquidity pool](https://en.wikipedia.org/wiki/Liquidity_pool) was swiftly drained, leaving unpaid bagworkers to discover that holding the floor is strictly hazardous to human posture.\n\n### Official Links\n- [Website](https://usebagworker.app/)\n- [Twitter](https://x.com/BagworkerLayer)\n\nOriginal token: [Bagworker ($BAGWORKER)](https://pump.fun/J82agapD9Wk6LTX4U9S38WkAHK1D1hjgDN49i8dNpump)",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Bagworker_BAGWORKER_8098e59e.webp",
+    "published_at": "2026-12-11T18:27:01.057410",
+    "category": "Pump",
+    "token_mint": "J82agapD9Wk6LTX4U9S38WkAHK1D1hjgDN49i8dNpump",
+    "token_name": "Bagworker",
+    "token_symbol": "BAGWORKER",
+    "pump_fun_link": "https://pump.fun/J82agapD9Wk6LTX4U9S38WkAHK1D1hjgDN49i8dNpump",
+    "website": "https://usebagworker.app/",
+    "twitter": "https://x.com/BagworkerLayer",
+    "telegram": "",
+    "author": "I’ll .docx Your Location"
+  },
+  {
     "type": "crypto_news",
     "id": "Ranger_launches_ICO_after_raccoon_eats_the_blockch_7dccae53",
     "title": "Ranger launches ICO after raccoon eats the blockchain",
@@ -13385,23 +13403,5 @@
     "category": "Business",
     "original_link": "https://fortune.com/2025/09/26/meta-facebook-ai-dating-bot-burnout-swipe-fatigue/",
     "author": "Rustbucket"
-  },
-  {
-    "type": "crypto",
-    "id": "Dividend_Coin_DIVIDEND_849ff0f1",
-    "title": "DIVIDEND Coin Announces Record-Breaking Negative Dividends",
-    "excerpt": "$DIVIDEND: Redefining wealth as 'less money.' Genius.",
-    "content": "Dividend Coin ($DIVIDEND), the latest triumph of transparent innovation emerging from the crucible of pump.fun, is challenging everything you thought you knew about investment returns. Eschewing the antiquated notion of 'gains,' $DIVIDEND proudly introduces a groundbreaking 'negative dividend' mechanism, designed to systematically reward early adopters with the liberating experience of diminishing capital. This revolutionary [DeFi](https://coinmarketcap.com/defi/) paradigm shift ensures only the truly dedicated remain, filtering out the weak-stomached who still cling to the archaic dream of 'profit.'\n\nProject leads, operating under the pseudonym 'The Collective Inevitable,' explain that this unprecedented model fosters unparalleled community strength. When every holder’s portfolio is in a state of carefully managed decline, true solidarity emerges. Forget moon missions; $DIVIDEND promises a deep-sea exploration of your conviction, ensuring your [liquidity pool](https://www.gemini.com/cryptopedia/liquidity-pool-defi-staking) contribution feels less like an investment and more like a charitable donation to the ongoing experiment in economic deconstruction.\n\nFuture plans include an 'anti-[staking](https://www.coinbase.com/learn/crypto-basics/what-is-staking)' program, where tokens are locked for a guaranteed loss, solidifying $DIVIDEND’s position as the market's most honest portrayal of value destruction. Truly, a masterpiece of modern crypto engineering, where the only thing guaranteed is the journey to zero.\n\nOriginal token: [Dividend Coin ($DIVIDEND)](https://pump.fun/CRRRncZpL8nCgNNzjCaUNGbJWpT2SVpWaD9hNjujpump)",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Dividend_Coin_DIVIDEND_849ff0f1.webp",
-    "published_at": "2025-09-27T18:05:24.504428",
-    "category": "Pump",
-    "token_mint": "CRRRncZpL8nCgNNzjCaUNGbJWpT2SVpWaD9hNjujpump",
-    "token_name": "Dividend Coin",
-    "token_symbol": "DIVIDEND",
-    "pump_fun_link": "https://pump.fun/CRRRncZpL8nCgNNzjCaUNGbJWpT2SVpWaD9hNjujpump",
-    "website": "",
-    "twitter": "",
-    "telegram": "",
-    "author": "iPhone 69"
   }
 ]
