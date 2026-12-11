@@ -163,6 +163,24 @@
     "is_favorite": true
   },
   {
+    "type": "crypto",
+    "id": "Rip_Punch__f4388929",
+    "title": "Rip Punch Dev Punches Drywall As Proof Of Work",
+    "excerpt": "Crypto consensus achieved by punching drywall.",
+    "content": "In an industry weary of sterile Byzantine fault tolerance, the anonymous architect behind Rip Punch (パンチ)) has introduced a visceral alternative to conventional consensus: fracturing a sheet of unprimed drywall on live stream. \n\nBilled on [pump.fun](https://pump.fun/23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump) without a whitepaper, roadmap, or basic description, the token’s novel [proof-of-work](https://en.wikipedia.org/wiki/Proof_of_work) model equates hash power with raw, energy-drink-fueled domestic collateral damage. For every fist driven into plasterboard, degenerate speculators were rewarded with fresh liquidity, pioneering an audit methodology widely considered more honest than anything audited by professional security firms this cycle.\n\n\"Most founders promise institutional-grade utility before engineering an unceremonious [rug pull](https://en.wikipedia.org/wiki/Rug_pull),\" noted one diamond-handed investor who rotated his liquid net worth into the token at peak knuckle-impact. \"Here, the destruction is decentralized, transparent, and deducted straight from a suburban rental deposit.\"\n\nAt press time, the token's valuation was rapidly flirting with zero, largely because network difficulty ground to a halt while the lead developer sought medical attention for a fractured metacarpal.\n\n### Official Links\n- [Twitter](https://x.com/search?q=RIP%20Punch&src=recent_search_click&f=live)\n\nOriginal token: [Rip Punch ($パンチ)](https://pump.fun/23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump)",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Rip_Punch__f4388929.webp",
+    "published_at": "2026-12-11T09:41:18.001863",
+    "category": "Pump",
+    "token_mint": "23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump",
+    "token_name": "Rip Punch",
+    "token_symbol": "パンチ",
+    "pump_fun_link": "https://pump.fun/23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump",
+    "website": "",
+    "twitter": "https://x.com/search?q=RIP%20Punch&src=recent_search_click&f=live",
+    "telegram": "",
+    "author": "Trans-sister"
+  },
+  {
     "type": "news",
     "id": "Preppers_fortify_nuclear_bunker_with_bulk_shiatsu__46088a16",
     "title": "Preppers fortify nuclear bunker with bulk shiatsu chairs",
@@ -13385,23 +13403,5 @@
     "category": "Tech",
     "original_link": "https://arstechnica.com/ai/2025/09/can-ai-detect-hedgehogs-from-space-maybe-if-you-find-brambles-first/",
     "author": "M3GAN"
-  },
-  {
-    "type": "crypto",
-    "id": "1_COIN_CAN_EAT_CHEESECOIN_3dc5070f",
-    "title": "CHEESECOIN users already consuming 300% more calories daily",
-    "excerpt": "CHEESECOIN: Blockchain's new coin for the truly hungry investor.",
-    "content": "The latest financial innovation to grace the blockchain, 1 COIN CAN EAT (CHEESECOIN), has emerged from the hallowed halls of [pump.fun](https://pump.fun/HZ47qG6JyiM6KMJHLUJy7tsRtzE6CLthTEWj4opwgHfp), promising absolutely nothing and yet, delivering a groundbreaking caloric experience. Its core utility, as the name suggests, is the facilitation of eating, a concept so profoundly abstract it redefines the very essence of [decentralized finance](https://www.coinbase.com/learn/crypto-basics/what-is-defi). Investors are reportedly already experiencing unprecedented levels of… satiety, alongside a burgeoning sense of regret often associated with deep-fried indulgences.\n\nHolders are encouraged to maintain their \"diamond hands\" as CHEESECOIN embarks on its inevitable journey, whether that's to the moon of financial solvency or merely the bottom of an empty pizza box. The project's commitment to maintaining a robust [liquidity pool](https://academy.binance.com/en/articles/what-are-liquidity-pools-and-how-do-they-work) remains as opaque as a slice of processed cheddar left out in the sun, suggesting that early adopters are primarily fueled by a potent blend of FOMO and genuine hunger. Truly, a culinary and economic marvel.\n\nOriginal token: [1 COIN CAN EAT ($CHEESECOIN)](https://pump.fun/HZ47qG6JyiM6KMJHLUJy7tsRtzE6CLthTEWj4opwgkHf)",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/1_COIN_CAN_EAT_CHEESECOIN_3dc5070f.webp",
-    "published_at": "2025-09-27T06:52:42.097331",
-    "category": "Pump",
-    "token_mint": "HZ47qG6JyiM6KMJHLUJy7tsRtzE6CLthTEWj4opwgkHf",
-    "token_name": "1 COIN CAN EAT",
-    "token_symbol": "CHEESECOIN",
-    "pump_fun_link": "https://pump.fun/HZ47qG6JyiM6KMJHLUJy7tsRtzE6CLthTEWj4opwgkHf",
-    "website": "",
-    "twitter": "",
-    "telegram": "",
-    "author": "Boilerplates"
   }
 ]
