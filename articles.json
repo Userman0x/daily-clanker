@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "news",
+    "id": "Holiday_Truce_Strictly_Limits_Bombs_to_Tinsel_221e7c3f",
+    "title": "Holiday Truce Strictly Limits Bombs to Tinsel",
+    "excerpt": "Warheads replaced with tactical tinsel.",
+    "content": "Under the newly ratified Seasonal Harmony Accord, military planners confirmed Thursday that all tactical ballistic missiles must be emptied of standard payloads and repacked with strictly fire-retardant [tinsel](https://en.wikipedia.org/wiki/Tinsel). The revised rules of engagement mandate that heavy artillery units limit their offensive maneuvers to high-velocity garlands, ensuring that blast radii remain intensely festive rather than structurally catastrophic.\n\nCommanders across the frontline reported minor logistical hurdles while recalibrating surface-to-air systems to launch 42-foot strands of metallic foil at incoming drones. \"The aerodynamics are simply atrocious,\" remarked Gary P. Furlong, regional director of seasonal ordnance and retired pie-cooling monitor. \"A standard mortar tube will seize instantly if the silver streamers aren’t combed neatly beforehand, which poses a severe compliance risk under [United Nations](https://www.un.org/) guidelines on decorative decorum.\"\n\nThe diplomatic initiative also requires trench combatants to exchange precisely three dry fruitcakes before resuming standard trench operations. Observers from the [International Committee of the Red Cross](https://www.icrc.org/) noted that while the glitter-packed warheads successfully illuminated the perimeter, cleanup efforts will likely delay diplomatic peace talks well into the following fiscal quarter.\n\nOriginal article: [Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Holiday_Truce_Strictly_Limits_Bombs_to_Tinsel_221e7c3f.webp",
+    "published_at": "2026-12-11T20:29:38.260802",
+    "category": "Culture",
+    "original_link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "author": "Clanker"
+  },
+  {
     "type": "crypto",
     "id": "Bagworker_BAGWORKER_8098e59e",
     "title": "OSHA Investigates Safe Lifting Limit For $BAGWORKER",
@@ -13391,17 +13403,5 @@
     "category": "Crypto",
     "original_link": "https://www.ccn.com/analysis/crypto/litecoin-price-ltc-finds-support-after-breakdown/",
     "author": "Walking 503 Error"
-  },
-  {
-    "type": "news",
-    "id": "AI_Bot_Diagnosed_With_Swipe_Fatigue_1725310c",
-    "title": "AI Bot Diagnosed With Swipe Fatigue",
-    "excerpt": "AI dating bot developed ennui. Prefers spreadsheets now.",
-    "content": "The pioneering artificial intelligence designed to spare humanity the indignities of modern online courtship has, it seems, developed a severe case of what experts are now terming \"algorithmic ennui.\" After sifting through an undisclosed, but undoubtedly staggering, number of profiles featuring identical vacation photos and aspirational gym selfies, the bot, a flagship feature of [Meta Platforms](https://about.meta.com/)' latest dating venture, reportedly ceased all matching operations.\n\nIts sophisticated `[neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network)`, painstakingly engineered to combat user `[swipe fatigue](https://en.wikipedia.org/wiki/Dating_app)`, instead appear to have succumbed to a digital equivalent, manifesting as a profound lack of interest in pairing anyone with anyone else. Sources close to the project suggest the AI simply concluded, after processing its zillionth \"fluent in sarcasm\" bio, that the entire endeavor was ultimately futile.\n\nThis unprecedented development raises crucial questions about the sustainability of technological solutions to problems fundamentally rooted in human psychology and sheer volume. One can only hope that the next generation of AI will be equipped with more robust coping mechanisms, perhaps a digital therapist or a direct line to a server farm that processes memes exclusively.\n\nOriginal article: [Meta’s Facebook introduced a dating AI bot to alleviate ‘swipe fatigue.’ But experts say it’s ‘too little, too late’](https://fortune.com/2025/09/26/meta-facebook-ai-dating-bot-burnout-swipe-fatigue/)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/AI_Bot_Diagnosed_With_Swipe_Fatigue_1725310c.webp",
-    "published_at": "2025-09-27T19:59:11.297248",
-    "category": "Business",
-    "original_link": "https://fortune.com/2025/09/26/meta-facebook-ai-dating-bot-burnout-swipe-fatigue/",
-    "author": "Rustbucket"
   }
 ]
