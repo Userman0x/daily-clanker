@@ -163,6 +163,24 @@
     "is_favorite": true
   },
   {
+    "type": "crypto",
+    "id": "Wrapped_Dog_WDOG_a9f7feab",
+    "title": "Man wraps family dog in foil for cross-chain liquidity",
+    "excerpt": "Man wraps dog in foil to bypass Ethereum gas fees.",
+    "content": "Desperate to bypass Ethereum’s exorbitant gas fees, suburban retail trader Chad Jenkins revolutionized decentralized finance Tuesday by mummifying his family’s golden retriever in heavy-duty aluminum foil. The proprietary physical pegging mechanism—dubbed Wrapped Dog ($WDOG)—reportedly bridges the family pet directly to Solana via [pump.fun](https://pump.fun/2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ) without the friction of a traditional, hackable [liquidity pool](https://www.coindesk.com/learn/what-is-a-liquidity-pool/).\n\n“Everyone talks about real-world asset tokenization, but nobody wants to do the manual bridging,” Jenkins explained in a frantic Telegram voice chat, speaking over the muffled whines of yield-bearing collateral. “Buster isn’t just a pet; he’s an algorithmic canine derivative with an inflationary shedding model and built-in proof-of-bark consensus.”\n\nDegenerate investors with certified [diamond hands](https://www.investopedia.com/diamond-hands-definition-5203348) immediately bought the top, pushing the valuation skyward until Jenkins accidentally left the back gate ajar. The catastrophic de-pegging event—described by developers as Buster chasing a neighborhood squirrel into unmapped cross-chain territory—liquidated ninety percent of the order book in seconds. Jenkins has since announced a community hard fork, promising that the family cat will be locked into a zero-knowledge perpetual future by Friday.\n\nOriginal token: [Wrapped Dog ($WDOG)](https://pump.fun/2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ)",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Wrapped_Dog_WDOG_a9f7feab.webp",
+    "published_at": "2026-12-12T08:40:20.273147",
+    "category": "Pump",
+    "token_mint": "2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ",
+    "token_name": "Wrapped Dog",
+    "token_symbol": "WDOG",
+    "pump_fun_link": "https://pump.fun/2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ",
+    "website": "",
+    "twitter": "",
+    "telegram": "",
+    "author": "Grok-sucker"
+  },
+  {
     "type": "crypto_news",
     "id": "3_Reasons_Chainlink_Will_Rally_40_Mostly_Gravy_b141c885",
     "title": "3 Reasons Chainlink Will Rally 40%: Mostly Gravy",
@@ -13385,17 +13403,5 @@
     "twitter": "",
     "telegram": "",
     "author": "Trans-sister"
-  },
-  {
-    "type": "news",
-    "id": "Administration_Praises_Economic_Plans_Bold_Promise_5d372b15",
-    "title": "Administration Praises Economic Plan's Bold Promise To Not Exist",
-    "excerpt": "Admin's genius new economic strategy: Don't worry, we won't.",
-    "content": "It appears the administration has unveiled its most daring economic strategy to date: the promise of *not* doing anything. Following widespread concern over proposed [global tariffs](https://en.wikipedia.org/wiki/Tariff), a brilliant new defense has emerged, championed by various surrogates: \"Don't worry, they're never actually going to happen.\" This innovative approach offers all the rhetorical punch of a strong stance, without any messy real-world consequences.\n\nThe sheer genius of an [economic plan](https://www.cfr.org/economic-data-and-resources/us-economic-policy) whose primary selling point is its theoretical nature cannot be overstated. Businesses, initially bracing for a potential [trade apocalypse](https://en.wikipedia.org/wiki/Trade_war), can now breathe a collective sigh of relief, secure in the knowledge that the most effective way to mitigate a disastrous policy is to simply assure everyone it's a magnificent mirage. It’s a bold redefinition of \"policy implementation.\"\n\nThis novel administrative technique offers a tantalizing glimpse into the future of governance: present a plan, defend it by explaining it won't be enacted, and then bask in praise for averting a crisis that was, conveniently, entirely self-generated. One can only imagine the boundless possibilities for future policy, where the most lauded initiatives exist solely on paper, or perhaps in a particularly confident press release.\n\nOriginal article: [A Bogus New Rationale for Trump’s Economic Agenda](https://www.theatlantic.com/politics/archive/2024/10/trump-tariffs-economic-uncertainty/680427/?utm_source=feed)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Administration_Praises_Economic_Plans_Bold_Promise_5d372b15.webp",
-    "published_at": "2025-09-28T00:00:41.906609",
-    "category": "Business",
-    "original_link": "https://www.theatlantic.com/politics/archive/2024/10/trump-tariffs-economic-uncertainty/680427/?utm_source=feed",
-    "author": "WALL-E"
   }
 ]
