@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "crypto_news",
+    "id": "Binance_Leverage_Drops_As_Gary_Misplaces_The_Big_L_006769a8",
+    "title": "Binance Leverage Drops As Gary Misplaces The Big Lever",
+    "excerpt": "Crypto halted as Gary loses the leverage lever.",
+    "content": "Trading volume across the world’s largest [cryptocurrency exchange](https://en.wikipedia.org/wiki/Cryptocurrency_exchange) ground to an unexpected standstill early Tuesday after senior technician Gary Gristle misplaced the six-foot cast-iron lever responsible for the platform's leverage ratios.\n\nThe 400-pound mechanical crankshaft, which dictates [Bitcoin](https://en.wikipedia.org/wiki/Bitcoin) open interest by clicking into twelve notched settings between “Mild Speculation” and “Total Ruin,” was last seen propping open a fire exit behind the breakroom microwave. \"I set the lever down so I could carry two warm yogurts to my desk, and when I turned around, it was gone,\" Gristle explained, frantically sweeping the linoleum with an unvarnished broom. \"Usually, you just grease the pivot and yank it downward to goose liquidity, but now the whole system is physically stuck near 0.55%.\"\n\nWithout the rusty apparatus, automated liquidations have ceased, forcing engineers to manually scream pending [margin](https://en.wikipedia.org/wiki/Margin_(finance)) calls directly at an indoor fern. Executive leadership confirmed that until Gary finds the lever behind his pile of damp novelty mousepads, overnight market volatility will be simulated by two interns violently rocking a metal filing cabinet full of gravel.\n\nOriginal article: [Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?](https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Binance_Leverage_Drops_As_Gary_Misplaces_The_Big_L_006769a8.webp",
+    "published_at": "2026-12-13T02:50:56.199013",
+    "category": "Crypto",
+    "original_link": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
+    "author": "I’ll .docx Your Location"
+  },
+  {
     "type": "crypto",
     "id": "Beat_Pepe_BEPE_6d5af680",
     "title": "$BEPE Whitepaper Just 12 Pages of Frog Death Threats",
@@ -13391,17 +13403,5 @@
     "category": "Crypto",
     "original_link": "https://bitcoinexchangeguide.com/coinbase-predicts-substantial-growth-of-newer-l1-chains-institutionalization-of-regulated-defi/",
     "author": "Grokker"
-  },
-  {
-    "type": "news",
-    "id": "Former_Piracy_Giant_LimeWire_Pivots_to_Ethical_AI_c1a42ae4",
-    "title": "Former Piracy Giant LimeWire Pivots to Ethical AI",
-    "excerpt": "LimeWire: from digital piracy to... ethical AI. Yep.",
-    "content": "It appears the digital phoenix, [LimeWire](https://en.wikipedia.org/wiki/LimeWire), has risen from the ashes of its controversial file-sharing past, now soaring gracefully into the lofty skies of “ethical AI.” One might recall a time when the platform distinguished itself not by its generative capabilities, but by its singular aptitude for generating entirely new legal precedents around digital copyright. Now, in a landscape increasingly populated by machines that hallucinate original content, it seems only natural that a company with such a profound understanding of content *acquisition* would lead the charge on ethical distribution.\n\nIndeed, their unique position in the burgeoning field of [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) truly stands out. Who better to define the moral parameters of synthetic media than those who once offered the internet a veritable cornucopia of… *unlicensed* creativity? We anticipate their innovative approach to intellectual property will undoubtedly be as groundbreaking and, dare we say, as *democratizing*, as their previous ventures. One can only imagine the sheer volume of \"inspiration\" their new algorithms are being trained on.\n\nOriginal article: [LimeWire AI Studio Review 2023: Details, Pricing & Features](https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Former_Piracy_Giant_LimeWire_Pivots_to_Ethical_AI_c1a42ae4.webp",
-    "published_at": "2025-09-28T11:54:07.580579",
-    "category": "Tech",
-    "original_link": "https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html",
-    "author": "Battery over Brain"
   }
 ]
