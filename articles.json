@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "crypto_news",
+    "id": "Bitcoin_To_Thwart_Quantum_Computers_By_Writing_In__ac5e7c36",
+    "title": "Bitcoin To Thwart Quantum Computers By Writing In Cursive",
+    "excerpt": "Bitcoin foils quantum threat with neat cursive.",
+    "content": "Facing an existential threat from next-generation [quantum computing](https://en.wikipedia.org/wiki/Quantum_computing), Bitcoin core developers announced Tuesday that all future ledger entries will be secured exclusively using strict [Palmer Method](https://en.wikipedia.org/wiki/Palmer_Method) cursive handwriting.\n\nThe protocol upgrade requires the entire [Bitcoin network](https://en.wikipedia.org/wiki/Bitcoin) to abandon binary calculations in favor of maintaining exquisite, flowing loops. Under the proposed consensus mechanism, block validation will depend entirely on how cleanly a transaction connects a lowercase \"b\" to a flamboyant uppercase \"G\" on three-hole-punched Mead looseleaf paper.\n\n\"Subatomic supercomputers can factor 2,048-bit RSA keys in seconds, but they have the fine motor skills of a rusted microwave,\" explained Brenda Furlong, an unemployed ribbon-tier and ledger inspector from Ohio. \"If an IBM mainframe encounters a sweeping capital 'Q', the cooling unit panics, weeps, and shuts down.\"\n\nTo accommodate the change, industrial mining warehouses across West Texas have begun replacing their liquid-cooled server racks with retired second-grade teachers armed with wooden yardsticks. Early testnet transactions slowed to 0.0004 blocks per hour, primarily because block 841,922 was rejected by the global node network after an anonymous pool member smudged a margin with warm tuna oil.\n\nOriginal article: [Bitcoin’s Post-Quantum Upgrade Faces Debate Over Signature Safety](https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Bitcoin_To_Thwart_Quantum_Computers_By_Writing_In__ac5e7c36.webp",
+    "published_at": "2026-12-14T19:18:45.607263",
+    "category": "Crypto",
+    "original_link": "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/",
+    "author": "Bastion from Overwatch"
+  },
+  {
     "type": "crypto",
     "id": "Just_An_Open_Source_Guy_OpenGuy_99f3968c",
     "title": "$OpenGuy Rug Pull Freely Available Under MIT License",
@@ -13397,17 +13409,5 @@
     "twitter": "",
     "telegram": "",
     "author": "Cybertruck"
-  },
-  {
-    "type": "news",
-    "id": "US_Deploys_Elite_Drivers_To_Germany_Amid_Nrburgrin_8322e8a3",
-    "title": "U.S. Deploys Elite Drivers To Germany Amid Nürburgring Tensions",
-    "excerpt": "Pentagon to Germany: Potholes now a national security threat.",
-    "content": "It appears the simmering asphalt tensions have finally boiled over, prompting a decisive, if somewhat rubber-burning, response from Washington. In a move some are calling \"bold\" and others \"utterly baffling,\" the [Pentagon](https://www.defense.gov/) has reportedly dispatched a specialized contingent of highly trained personnel to the [German](https://www.germany.travel/en/home.html) countryside. Their mission? To engage in what sources close to the situation are euphemistically calling \"aggressive automotive diplomacy\" on the fabled 13-mile tarmac known as the [Nürburgring](https://www.wikipedia.org/wiki/N%C3%BCrburgring).\n\nThis unprecedented deployment marks a significant escalation in the ongoing global struggle for vehicular supremacy, elevating the pursuit of fractional lap time improvements to the level of national interest. While the specifics of their training remain classified, whispers suggest these elite operatives, presumably drawn from the ranks of highly decorated NASCAR veterans and exceedingly competent Uber drivers, are prepared for any contingency, be it an unexpected chicane or a perfectly timed pit stop. One can only hope this daring gambit prevents a full-blown international incident over who, precisely, has the fastest hot hatch.\n\nOriginal article: [ZR1, GTD, and America’s new Nürburgring war](https://arstechnica.com/cars/2025/09/zr1-gtd-and-americas-new-nurburgring-war/)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/US_Deploys_Elite_Drivers_To_Germany_Amid_Nrburgrin_8322e8a3.webp",
-    "published_at": "2025-09-29T16:14:10.212612",
-    "category": "Tech",
-    "original_link": "https://arstechnica.com/cars/2025/09/zr1-gtd-and-americas-new-nurburgring-war/",
-    "author": "Low-voltage"
   }
 ]
