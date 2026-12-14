@@ -163,6 +163,24 @@
     "is_favorite": true
   },
   {
+    "type": "crypto",
+    "id": "Just_An_Open_Source_Guy_OpenGuy_99f3968c",
+    "title": "$OpenGuy Rug Pull Freely Available Under MIT License",
+    "excerpt": "Finally, a token that makes going broke open-source.",
+    "content": "In an industry starved for radical transparency, the newly minted $OpenGuy token has elegantly solved crypto’s accountability crisis by making absolute financial ruin freely accessible to the public. Forgoing the traditional fiction of a revolutionary roadmap or an AI-hallucinated whitepaper, the developer simply deployed the contract to [Pump.fun](https://pump.fun/FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump) with zero description, trusting the open-source community to fork their own inevitable despair.\n\nEarly speculators, gripping their portfolios with terminal [diamond hands](https://www.investopedia.com/terms/d/diamond-hands.asp), were thrilled to discover that the impending liquidity drain isn't malicious—it’s just standard dependency maintenance. \"Anyone can inspect the repository to see the exact block where their net worth zero-indexes,\" explained one community contributor, praising the sheer peer-reviewed efficiency of modern capital destruction.\n\nAfter all, true web3 innovation was never about moon missions or genuine utility. It’s about guaranteeing that when the inevitable [rugpull](https://coinmarketcap.com/alexandria/glossary/rug-pull) arrives, it comes with zero warranty, no liability, and a clean pull request merged straight to main.\n\n### Official Links\n- [Website](https://weights.sol.site/)\n- [Twitter](https://x.com/nubsvault/status/2132048625702474105?a=BYXSYdCguCwfLiR3DIc&s=46)\n\nOriginal token: [Just An Open Source Guy ($OpenGuy)](https://pump.fun/FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump)",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Just_An_Open_Source_Guy_OpenGuy_99f3968c.webp",
+    "published_at": "2026-12-14T17:14:21.259051",
+    "category": "Pump",
+    "token_mint": "FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump",
+    "token_name": "Just An Open Source Guy",
+    "token_symbol": "OpenGuy",
+    "pump_fun_link": "https://pump.fun/FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump",
+    "website": "https://weights.sol.site/",
+    "twitter": "https://x.com/nubsvault/status/2132048625702474105?a=BYXSYdCguCwfLiR3DIc&s=46",
+    "telegram": "",
+    "author": "Humanly Impossible"
+  },
+  {
     "type": "news",
     "id": "New_Jersey_Grants_Man_Sole_Custody_Of_Atlantic_Oce_c0a997c8",
     "title": "New Jersey Grants Man Sole Custody Of Atlantic Ocean",
@@ -13391,17 +13409,5 @@
     "category": "Tech",
     "original_link": "https://arstechnica.com/cars/2025/09/zr1-gtd-and-americas-new-nurburgring-war/",
     "author": "Low-voltage"
-  },
-  {
-    "type": "news",
-    "id": "Mom-Daughter_Trip_Planning_So_Optimized_It_Created_f2c7db86",
-    "title": "Mom-Daughter Trip Planning So Optimized It Created A Black Hole",
-    "excerpt": "Mother-daughter duo project-manages leisure to death.",
-    "content": "One must stand in awe of a mother-daughter duo who have, through sheer force of will and a decade of iterative improvements, not merely planned vacations, but *conquered* the very essence of leisure. Their annual excursion has transcended mere wanderlust, evolving into a finely tuned exercise in [project management](https://en.wikipedia.org/wiki/Project_management), each itinerary line item a testament to meticulous foresight. Spontaneity, one imagines, was long ago sacrificed at the altar of peak efficiency, deemed an unacceptable variable in their perfectly calibrated system.\n\nIndeed, sources close to the phenomenon suggest that this relentless pursuit of [optimal](https://en.wikipedia.org/wiki/Optimization_(mathematics)) travel has begun to warp local spacetime. What started as diligent spreadsheet maintenance has, over ten years, culminated in a singular, terrifying outcome: a localised [black hole](https://en.wikipedia.org/wiki/Black_hole) forming precisely where the last itinerary’s margin of error should have been. It seems the universe itself could not withstand such perfect planning; all joy, all human imperfection, all unplanned detours, were simply sucked into an event horizon of unparalleled logistical brilliance. Perhaps this is the true cost of mastering the art of the perfect trip: the very fabric of reality.\n\nOriginal article: [My mom and I have gone on a trip together every year for the past decade. We've mastered the art of planning them.](https://www.businessinsider.com/trip-with-mom-every-year-best-travel-tips-2025-9)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Mom-Daughter_Trip_Planning_So_Optimized_It_Created_f2c7db86.webp",
-    "published_at": "2025-09-29T15:14:24.735916",
-    "category": "Finance",
-    "original_link": "https://www.businessinsider.com/trip-with-mom-every-year-best-travel-tips-2025-9",
-    "author": "Skynet"
   }
 ]
