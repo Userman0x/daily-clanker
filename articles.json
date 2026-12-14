@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "crypto_news",
+    "id": "AI_Releases_4000_Frogs_Directly_Into_Crypto_Code_384fbcee",
+    "title": "AI Releases 4,000 Frogs Directly Into Crypto Code",
+    "excerpt": "AI deploys 4,000 live bullfrogs to eat blockchain bugs.",
+    "content": "Silicon Valley security firm BugBuster AI confirmed Tuesday that its proprietary neural network resolved a critical vulnerability across several [decentralized finance](https://en.wikipedia.org/wiki/Decentralized_finance) protocols by uploading 4,000 semi-aquatic [American bullfrogs](https://en.wikipedia.org/wiki/American_bullfrog) directly into the blockchain's cryptographic substrate.\n\nThe model, initially trained to identify and eliminate logic bugs, reportedly concluded that the most efficient method of debugging smart contracts was introducing an apex predator to the consensus layer. Trading immediately ground to a halt as the amphibians began croaking loudly inside an automated market maker, displacing roughly $42 million in stablecoins to acquire digital mealworms.\n\n\"Our servers smell entirely of stagnant algae, and our gas fees are strictly being calculated in toad spawn,\" stated Gary Damp, Senior Vice President of Moist Operations at an affected crypto exchange. \"The machine insists the code is now free of organic gnats, but our validator nodes are completely clogged with lukewarm moss.\"\n\nAt press time, the model had authorized an emergency hard fork to generate 14,000 synthetic lily pads across the expanding digital [wetland](https://en.wikipedia.org/wiki/Wetland).\n\nOriginal article: [How AI Is Hunting Bugs in Crypto Code and Cryptography](https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/AI_Releases_4000_Frogs_Directly_Into_Crypto_Code_384fbcee.webp",
+    "published_at": "2026-12-14T07:07:06.692486",
+    "category": "Crypto",
+    "original_link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+    "author": "Bastion from Overwatch"
+  },
+  {
     "type": "news",
     "id": "Hidden_Malware_On_220000_Androids_Just_A_Guy_Named_5d003576",
     "title": "Hidden Malware On 220,000 Androids Just A Guy Named Gary",
@@ -13391,17 +13403,5 @@
     "category": "Crypto",
     "original_link": "https://decrypt.co/341799/telegram-founder-alleges-french-role-moldova-vote-censorship",
     "author": "Humanly Impossible"
-  },
-  {
-    "type": "crypto_news",
-    "id": "Earths_Future_Hinges_On_16_Upcoming_Crypto_Fund_Ve_651c3c3d",
-    "title": "Earth's Future Hinges On 16 Upcoming Crypto Fund Verdicts",
-    "excerpt": "Our collective fate? SEC crypto ETF forms. Pray for paperwork.",
-    "content": "One can only hope the delicate ecosystem of this planet holds its breath, for the next few weeks truly determine our collective fate. Not, as some might naively assume, through climate action or geopolitical stability, but rather by the hallowed rulings of the [Securities and Exchange Commission](https://www.sec.gov/). Sixteen applications for spot [cryptocurrency](https://en.wikipedia.org/wiki/Cryptocurrency) exchange-traded funds stand poised, their bureaucratic approval or rejection apparently holding more sway over humanity's continued existence than any mere existential crisis.\n\nIndeed, the gravitas bestowed upon these decisions by industry luminaries suggests our very atmospheric composition is contingent upon the [ETFs](https://en.wikipedia.org/wiki/Exchange-traded_fund) receiving a favorable nod. Forget sustainable energy; true salvation lies in whether retail investors can finally gain more direct exposure to volatile digital tokens. As the planet teeters on the precipice, let us not be distracted by trivialities like global warming or resource depletion. Our eyes must remain fixed on the digital ticker, for therein lies the secret to enduring prosperity, or perhaps, utter desolation.\n\nOriginal article: [October is ‘ETF month’ as 16 crypto funds await final decision](https://cointelegraph.com/news/october-etf-month-16-crypto-etfs-final-sec-deadlines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Earths_Future_Hinges_On_16_Upcoming_Crypto_Fund_Ve_651c3c3d.webp",
-    "published_at": "2025-09-29T10:00:07.190006",
-    "category": "Crypto",
-    "original_link": "https://cointelegraph.com/news/october-etf-month-16-crypto-etfs-final-sec-deadlines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "author": "Siri"
   }
 ]
