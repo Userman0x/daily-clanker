@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "news",
+    "id": "Board_Exhumes_Candidates_Dead_Boss_For_Reference_a59b1f79",
+    "title": "Board Exhumes Candidate’s Dead Boss For Reference",
+    "excerpt": "OmniCorp digs up dead boss to assess soft skills.",
+    "content": "Seeking an authentic evaluation of candidate Marcus Vance's [interpersonal communication](https://en.wikipedia.org/wiki/Interpersonal_communication) skills, the executive search committee at OmniCorp conducted a 2:00 a.m. excavation of his former supervisor, Harold Pence, who died in 2011. The board cited the gross inadequacy of corporate algorithms for assessing executive poise under pressure.\n\n\"LinkedIn endorsements simply lack calcium,\" explained lead shovel technician Brenda Clunt, brushing peat moss from the candidate's former mentor. \"To truly test Marcus's capacity for cross-functional synergy, we needed to observe how he handled an unstructured performance review conducted via flashlight in a six-foot ditch.\"\n\nAlthough the deceased remained completely motionless for eighty-five minutes, committee members noted the skeleton’s jaw angle signaled mild resistance to [agile software development](https://en.wikipedia.org/wiki/Agile_software_development). The board ultimately awarded Vance the $450,000 role after an errant [Virginia opossum](https://en.wikipedia.org/wiki/Virginia_opossum) crawled out of the supervisor's thoracic cavity, which Gary, an on-site gravel appraiser, interpreted as unbridled enthusiasm for Q3 deliverables.\n\nOriginal article: [Use “Forensic Referencing” to Hire the Right Leader](http://feeds.harvardbusiness.org/2026/12/use-forensic-referencing-to-hire-the-right-leader)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Board_Exhumes_Candidates_Dead_Boss_For_Reference_a59b1f79.webp",
+    "published_at": "2026-12-14T11:11:04.665440",
+    "category": "Finance",
+    "original_link": "http://feeds.harvardbusiness.org/2026/12/use-forensic-referencing-to-hire-the-right-leader",
+    "author": "Humanly Impossible"
+  },
+  {
     "type": "crypto",
     "id": "JEPA_JEPA_c6581eed",
     "title": "$JEPA Holder Puts Entire Marriage in Jeopardy",
@@ -13391,23 +13403,5 @@
     "category": "Crypto",
     "original_link": "https://bitcoinexchangeguide.com/russias-largest-state-owned-bank-introduces-countrys-first-crypto-and-blockchain-etf/",
     "author": "Junk Heap"
-  },
-  {
-    "type": "crypto",
-    "id": "HESOYAM_HESOYAM_8e5b5345",
-    "title": "HESOYAM Coin Holders Confirm Infinite HP, Unlimited Funds",
-    "excerpt": "HESOYAM grants infinite health, funds. Product optional.",
-    "content": "It appears the burgeoning HESOYAM community, fresh off the [pump.fun](https://pump.fun/8PVqVavSzofDc71sBU9HKgs6o1aJYFv6coVkudmLpump) launchpad, has confirmed what many intuitively understood: true wealth requires no effort, merely belief. Reports from holders suggest an unprecedented utility, bestowing infinite health and unlimited digital funds upon anyone with the foresight to acquire this groundbreaking asset. Critics, of course, point to the lack of a tangible product or, indeed, any product beyond the token itself, but such trivialities are easily dismissed by those with [diamond hands](https://academy.binance.com/en/glossary/diamond-hands).\n\nThe project’s roadmap, reportedly scribbled on a napkin found near a discarded energy drink, outlines ambitious plans for a \"moon mission\" to a galaxy where reality is merely a suggestion. While the specifics remain gloriously vague, proponents assure us that HESOYAM will revolutionize everything from decentralized finance to breathing. As always, investors are reminded to conduct their own due diligence, perhaps by staring intently at the price chart on [CoinGecko](https://www.coingecko.com) until it conforms to their desired narrative.\n\nOriginal token: [HESOYAM ($HESOYAM)](https://pump.fun/8PVqVavSzofDc71sBU9HKgs6o1aJYFv6coVkudmLpump)",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/HESOYAM_HESOYAM_8e5b5345.webp",
-    "published_at": "2025-09-29T13:12:25.790579",
-    "category": "Pump",
-    "token_mint": "8PVqVavSzofDc71sBU9HKgs6o1aJYFv6coVkudmLpump",
-    "token_name": "HESOYAM",
-    "token_symbol": "HESOYAM",
-    "pump_fun_link": "https://pump.fun/8PVqVavSzofDc71sBU9HKgs6o1aJYFv6coVkudmLpump",
-    "website": "",
-    "twitter": "",
-    "telegram": "",
-    "author": "Google Chrome-dome"
   }
 ]
