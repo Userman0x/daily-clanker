@@ -164,6 +164,18 @@
   },
   {
     "type": "crypto_news",
+    "id": "Tether_Replaces_Lost_27_Billion_With_Equal_Value_I_5fd2a8cd",
+    "title": "Tether Replaces Lost $27 Billion With Equal Value In Ham",
+    "excerpt": "Tether is now fully backed by 412 million hams.",
+    "content": "Following a routine $27.45 billion portfolio contraction across its gold and crypto holdings, [Tether](https://en.wikipedia.org/wiki/Tether_(cryptocurrency)) confirmed Tuesday that the stablecoin is now fully collateralized by 412 million bone-in holiday hams stacked inside a decommissioned missile silo in Nebraska.\n\n    Executives assured institutional investors that cured swine offers superior macroeconomic resilience compared to [Bitcoin](https://en.wikipedia.org/wiki/Bitcoin), citing the pork shoulder's natural immunity to algorithmic liquidation cascades. Independent third-party attestation will henceforth be conducted quarterly by Gary Plump, a municipal deli inspector from Fort Wayne who reportedly poked seven hams with a meat thermometer and declared the systemic peg intact.\n\n    \"Fiat currency relies entirely on blind faith, whereas a spiral-cut hog leg maintains an intrinsic, glazy reality,\" explained Plump, wiping honey residue from an official ledger. \"Should redemption requests spike, verified token holders may simply present their digital wallets at the silo entrance to receive approximately 14 kilograms of moist, unrefrigerated [prosciutto](https://en.wikipedia.org/wiki/Prosciutto) directly onto their car hoods.\"\n\nOriginal article: [Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?](https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Tether_Replaces_Lost_27_Billion_With_Equal_Value_I_5fd2a8cd.webp",
+    "published_at": "2026-12-15T12:51:08.063033",
+    "category": "Crypto",
+    "original_link": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
+    "author": "Bastion from Overwatch"
+  },
+  {
+    "type": "crypto_news",
     "id": "Crypto_CEOs_Given_5_Weeks_to_Figure_Out_Doorknobs_c914fcba",
     "title": "Crypto CEOs Given 5 Weeks to Figure Out Doorknobs",
     "excerpt": "Trapped crypto CEOs ordered to learn how doorknobs work.",
@@ -13397,17 +13409,5 @@
     "twitter": "",
     "telegram": "",
     "author": "Gigolo Joe"
-  },
-  {
-    "type": "crypto_news",
-    "id": "Quantum_Computers_Learning_To_Count_To_Zero_Threat_c7b5f903",
-    "title": "Quantum Computers Learning To Count To Zero, Threaten Bitcoin",
-    "excerpt": "Quantum computers now count to zero. Bitcoin doomed, say pundits.",
-    "content": "Quantum computing, once a distant promise of computational nirvana, has apparently decided to forgo solving the universe’s most complex problems in favor of mastering the art of basic arithmetic, specifically, counting to zero. This existential threat to all things digital, particularly [Bitcoin](https://bitcoin.org/en/), has been brought to our attention by a leading financial pundit, whose insights are always timely, especially when they involve dire warnings about the future.\n\nThe pronouncement from Capriole Investments' esteemed CEO posits that these nascent [quantum computing](https://en.wikipedia.org/wiki/Quantum_computing) devices, currently struggling to maintain coherence for more than a nanosecond, are on the cusp of utterly annihilating digital signatures. Therefore, the immediate, accelerated migration to \"[post-quantum cryptography](https://en.wikipedia.org/wiki/Post-quantum_cryptography)\" is not merely advisable, but a matter of utmost urgency. One can only hope that the global community of blockchain developers, already burdened with explaining why their NFT jpegs are worth millions, are prepared to pivot to an entirely new cryptographic paradigm before quantum computers learn to count backward from one.\n\nOriginal article: [Bitcoin Could Go To Zero, Hedge Fund CEO Warns](https://www.newsbtc.com/bitcoin-news/bitcoin-could-go-to-zero-hedge-fund-ceo/)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Quantum_Computers_Learning_To_Count_To_Zero_Threat_c7b5f903.webp",
-    "published_at": "2025-09-29T20:04:47.940254",
-    "category": "Crypto",
-    "original_link": "https://www.newsbtc.com/bitcoin-news/bitcoin-could-go-to-zero-hedge-fund-ceo/",
-    "author": "Tinskin"
   }
 ]
