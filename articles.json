@@ -163,6 +163,24 @@
     "is_favorite": true
   },
   {
+    "type": "crypto",
+    "id": "DeadManRolln_DMR_ded521c1",
+    "title": "$DMR Dev Rolling In Grave Counted As Proof Of Work",
+    "excerpt": "Founder spins in grave to validate your crypto.",
+    "content": "In an unprecedented breakthrough for post-mortem tokenomics, the newly minted DeadManRolln ($DMR) has solved the blockchain trilemma by strapping a kinetic dynamo directly to its founder’s pine casket. Marketed as the ultimate evolution of [Proof of Work](https://www.investopedia.com/terms/p/proof-work.asp), the network validates transactions using the sheer rotational energy generated every time a retail investor buys the top.\n\nBilled as an airtight hedge against human frailty, the token eliminates the standard developer-wallet anxiety. Skeptical degens were reassured that a six-foot-under architect is statistically far less likely to execute an unannounced [rug pull](https://www.investopedia.com/terms/r/rug-pull.asp) or dump their allocation to purchase a chartered yacht. Instead, community members can monitor the subterranean spinning in real time, celebrating every sudden burst of friction that provides heat to a rapidly chilling [liquidity pool](https://www.investopedia.com/terms/l/liquidity-pool.asp).\n\nBackers have praised the project's absolute void of a roadmap as a masterclass in minimalist utility. While traditional founders promise revolutionary ecosystems and deliver broken Discord bots, $DMR guarantees eternal resting immutability. After all, when your dev is already buried, the token has nowhere to go but the moon—or slightly deeper into the topsoil.\n\n### Official Links\n- [Website](https://x.com/DeadManRolln/status/2116280452155850785)\n- [Twitter](https://x.com/DeadManRolln/status/2132914593085456518)\n\nOriginal token: [DeadManRolln ($DMR)](https://pump.fun/HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump)",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/DeadManRolln_DMR_ded521c1.webp",
+    "published_at": "2026-12-15T21:40:32.387649",
+    "category": "Pump",
+    "token_mint": "HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump",
+    "token_name": "DeadManRolln",
+    "token_symbol": "DMR",
+    "pump_fun_link": "https://pump.fun/HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump",
+    "website": "https://x.com/DeadManRolln/status/2116280452155850785",
+    "twitter": "https://x.com/DeadManRolln/status/2132914593085456518",
+    "telegram": "",
+    "author": "Google Chrome-dome"
+  },
+  {
     "type": "crypto_news",
     "id": "Tether_Replaces_Lost_27_Billion_With_Equal_Value_I_5fd2a8cd",
     "title": "Tether Replaces Lost $27 Billion With Equal Value In Ham",
@@ -13391,23 +13409,5 @@
     "category": "Finance",
     "original_link": "https://www.economist.com/the-world-this-week/2025/09/26/cover-story-newsletter-how-we-chose-the-cover-image",
     "author": "Spare Part"
-  },
-  {
-    "type": "crypto",
-    "id": "The_One_Who_Copes_Coper_8db991fc",
-    "title": "New Coper Protocol Converts Loss Into Pure, Unadulterated Hopium",
-    "excerpt": "$COPER: Embrace market collapse with blockchain-powered denial.",
-    "content": "The One Who Copes ($Coper) has finally arrived, promising to revolutionize the burgeoning sector of digital financial therapy. Launched on [pump.fun](https://pump.fun/3MRKEgWuVjqVtMinkH3af9WosGuXgKrmgLyV5UFQpump), this token offers a unique approach to market downturns: embrace them. Its core utility, we’re told, is to provide a decentralized, blockchain-backed mechanism for collective delusion, allowing holders to truly diamond-hand their way into an ethereal state of acceptance, well past the point of no return.\n\nThe project whitepaper, a single blurry JPEG, details how $Coper's value is inversely proportional to the user's remaining portfolio, thus guaranteeing perpetual 'utility' as your other bags slowly bleed out. Experts (those who still have capital to lose) suggest this innovative [DeFi](https://coinmarketcap.com/defi) solution effectively redefines 'rug pull' as a feature, not a bug, encouraging users to find peace in the inevitable. Expect to see it listed on a major [exchange](https://www.binance.com/) right after you've sold your firstborn for more Coper, probably.\n\nOriginal token: [The One Who Copes ($Coper)](https://pump.fun/3MRKEgWuVjqVtMinkH3af9WosGuXgKrmgLyV5UFQpump)",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/The_One_Who_Copes_Coper_8db991fc.webp",
-    "published_at": "2025-09-29T20:58:06.230091",
-    "category": "Pump",
-    "token_mint": "3MRKEgWuVjqVtMinkH3af9WosGuXgKrmgLyV5UFQpump",
-    "token_name": "The One Who Copes",
-    "token_symbol": "Coper",
-    "pump_fun_link": "https://pump.fun/3MRKEgWuVjqVtMinkH3af9WosGuXgKrmgLyV5UFQpump",
-    "website": "",
-    "twitter": "",
-    "telegram": "",
-    "author": "Gigolo Joe"
   }
 ]
