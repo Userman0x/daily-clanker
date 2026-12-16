@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "news",
+    "id": "Sentient_Office_Chair_Chooses_Night_Janitor_as_Ves_87480ba4",
+    "title": "Sentient Office Chair Chooses Night Janitor as Vessel",
+    "excerpt": "Sonoco CEO ascribes leadership to being chosen b.",
+    "content": "Original article: [‘When it’s done right, the chair chooses the person’: Sonoco’s next CEO on rising from the night shift](https://fortune.com/2026/12/16/sonoco-ceo-ernest-haynes-night-shift/)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Sentient_Office_Chair_Chooses_Night_Janitor_as_Ves_87480ba4.webp",
+    "published_at": "2026-12-16T20:34:56.710632",
+    "category": "Business",
+    "original_link": "https://fortune.com/2026/12/16/sonoco-ceo-ernest-haynes-night-shift/",
+    "author": "Boilerplates"
+  },
+  {
     "type": "crypto",
     "id": "Solmon_Solmon_28eefe2d",
     "title": "$SOLMON Whale Swims Upstream Directly Into Bear Market",
@@ -13409,17 +13421,5 @@
     "category": "Finance",
     "original_link": "https://hbr.org/2025/09/when-two-leaders-are-better-than-one",
     "author": "Airplane Mode"
-  },
-  {
-    "type": "news",
-    "id": "Officials_Warn_Against_Unsupervised_Sunday_Reads_6926975f",
-    "title": "Officials Warn Against Unsupervised Sunday Reads",
-    "excerpt": "Health alert: Unsupervised Sabbath texts cause mild faith loss.",
-    "content": "It appears a new public health advisory has been issued, urging caution for those considering unsupervised engagement with textual material on the Sabbath. Experts warn that exposure to unmediated analyses of [corruption](https://en.wikipedia.org/wiki/Corruption) and policy malfeasance can lead to unpleasant side effects, including but not limited to, existential dread and a mild loss of faith in humanity. One particularly potent article dissects the grand delusion that gripped [Silicon Valley](https://en.wikipedia.org/wiki/Silicon_Valley), where tech titans, in a moment of unparalleled foresight, apparently secured precisely what they desired by facilitating the ascent of [Donald Trump](https://en.wikipedia.org/wiki/Donald_Trump). The ensuing retrospective regret suggests a nuanced understanding of \"desire\" – perhaps they desired change, but neglected to specify a *positive* change.\n\nThis profound revelation, that powerful entities sometimes miscalculate the consequences of their own actions, is truly groundbreaking. One can only imagine the sheer fortitude required to face such inconvenient truths before one's artisanal brunch. Readers are advised to proceed with a strong cup of ethically sourced coffee and, ideally, a large cushion to scream into.\n\nOriginal article: [10 Sunday Reads](https://ritholtz.com/2025/09/10-sunday-reads-201/)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Officials_Warn_Against_Unsupervised_Sunday_Reads_6926975f.webp",
-    "published_at": "2025-09-30T12:34:03.819615",
-    "category": "Finance",
-    "original_link": "https://ritholtz.com/2025/09/10-sunday-reads-201/",
-    "author": "Humanoid"
   }
 ]
