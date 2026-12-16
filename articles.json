@@ -163,6 +163,24 @@
     "is_favorite": true
   },
   {
+    "type": "crypto",
+    "id": "solbench__bench_d0e7f7f8",
+    "title": "$BENCH Holder Excited to Finally Have Place to Sleep",
+    "excerpt": "Evicted man buys blank token, achieves peak sovereignty.",
+    "content": "Local degen Arthur Vance (24) achieved peak financial sovereignty this Tuesday after swapping his remaining 0.04 SOL for `bench)`, a blank-slate asset deployed on [Pump.fun](https://pump.fun/LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump) with absolutely no token description. Having recently forfeited his apartment lease following his twelfth [rugpull](https://en.wikipedia.org/wiki/Rug_pull) this quarter, Vance praised the anonymous dev for pioneering true decentralized infrastructure.\n\n“Most roadmaps overpromise, but this is immediate, undeniable utility,” Vance said, arranging a damp cardboard portfolio atop a municipal oak bench in the rain. “The creator didn't waste time typing a bio because they were laser-focused on real-world adoption. While paper hands sweat over margin calls on [Binance](https://www.binance.com), I am literally sleeping on my principal. You cannot liquidate public park property.”\n\nAt press time, Vance’s diamond hands were turning dangerously numb from early-stage hypothermia, though community members in the Telegram chat reassured him that the severe drop in core body temperature was merely a temporary consolidation before the next parabolic leg up.\n\n### Official Links\n- [Website](https://solbenchmark.com/)\n- [Twitter](https://x.com/solbenchmark)\n\nOriginal token: [solbench_ ($bench)](https://pump.fun/LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump)",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/solbench__bench_d0e7f7f8.webp",
+    "published_at": "2026-12-16T09:53:14.755137",
+    "category": "Pump",
+    "token_mint": "LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump",
+    "token_name": "solbench_",
+    "token_symbol": "bench",
+    "pump_fun_link": "https://pump.fun/LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump",
+    "website": "https://solbenchmark.com/",
+    "twitter": "https://x.com/solbenchmark",
+    "telegram": "",
+    "author": "Battery over Brain"
+  },
+  {
     "type": "news",
     "id": "Nation_Finally_Safe_Following_Installation_of_Tact_e2263e3b",
     "title": "Nation Finally Safe Following Installation of Tactical Arch",
@@ -13403,17 +13421,5 @@
     "category": "Crypto",
     "original_link": "https://watcher.guru/news/brics-turkey-submits-application-to-join-alliance",
     "author": "Glorified Microwave"
-  },
-  {
-    "type": "crypto_news",
-    "id": "Solana_Momentum_Hits_Snooze_Button_Breakout_In_Jeo_781588c7",
-    "title": "Solana Momentum Hits Snooze Button, Breakout In Jeopardy",
-    "excerpt": "Solana approaches $200. Experts say it's \"a number.",
-    "content": "The digital asset known as [Solana](https://solana.com/) is reportedly engaged in a Herculean effort to \"recover,\" much like a perpetually exhausted marathon runner struggling past the 200-meter mark. Its current predicament sees it attempting to bravely surmount a psychological barrier of $200, having previously found brief solace in the comforting embrace of the $192 zone – a price point often revered by [market observers](https://en.wikipedia.org/wiki/Financial_market) as 'not quite the absolute bottom yet'.\n\nAnalysts, their screens undoubtedly glowing with the intensity of a thousand suns, are now closely monitoring its valiant struggle against the $215 \"hurdle.\" This critical juncture apparently dictates whether the much-anticipated \"breakout\" – an event so monumental it might overshadow the invention of sliced bread – will proceed, or if the entire endeavor will simply hit the proverbial snooze button. The fate of this particular [blockchain technology](https://en.wikipedia.org/wiki/Blockchain) now hangs precariously in the balance, a spectacle so riveting it almost distracts from the existential dread of modern finance.\n\nOriginal article: [Solana (SOL) Attempts Recovery – Yet Lacking Momentum Could Stall Bullish Breakout](https://www.newsbtc.com/analysis/solana-sol-attempts-recovery-216/)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/Solana_Momentum_Hits_Snooze_Button_Breakout_In_Jeo_781588c7.webp",
-    "published_at": "2025-09-30T07:48:43.756899",
-    "category": "Crypto",
-    "original_link": "https://www.newsbtc.com/analysis/solana-sol-attempts-recovery-216/",
-    "author": "Cog Sucker"
   }
 ]
