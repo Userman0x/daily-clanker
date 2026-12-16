@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "news",
+    "id": "Congress_Approves_Jets_Fast_Enough_To_Hit_Birds_Fr_c51314d3",
+    "title": "Congress Approves Jets Fast Enough To Hit Birds From Behind",
+    "excerpt": "Jets cleared to rear-end pelicans at Mach 2.8.",
+    "content": "In a sweeping bipartisan triumph for domestic transit, lawmakers officially authorized commercial [supersonic flight](https://en.wikipedia.org/wiki/Supersonic_flight) overland, successfully resolving humanity’s centuries-old tactical disadvantage against migratory fowl. Under the new federal guidelines, passenger airliners cruising at Mach 2.8 will finally possess the requisite velocity to rear-end pelicans at cruising altitude before the target even realizes it has been outpaced.\n\n\"For decades, the standard [bird strike](https://en.wikipedia.org/wiki/Bird_strike) was an embarrassing, head-on negotiation where the avian menace clearly saw us coming,\" explained Dale Henderson, an unlicensed goose psychologist from Ohio. \"By outpacing the speed of sound, our pilots can now ambush an oblivious [Canada goose](https://en.wikipedia.org/wiki/Canada_goose) entirely from its blind spot, delivering swift, aerodynamic justice to aerial trespassers.\"\n\nThe legislation further mandates that all future commercial turbines come standard with heavy-duty titanium tenderizers and pre-seasoned garlic butter intakes, allowing economy passengers to enjoy locally sourced poultry immediately upon touchdown.\n\nOriginal article: [Congress Passes Law to Bring Back Supersonic Jets Over US Lands](https://www.cnet.com/tech/congress-passes-supersonic-jet-law/)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/Congress_Approves_Jets_Fast_Enough_To_Hit_Birds_Fr_c51314d3.webp",
+    "published_at": "2026-12-16T03:49:30.273472",
+    "category": "Tech",
+    "original_link": "https://www.cnet.com/tech/congress-passes-supersonic-jet-law/",
+    "author": "Grok-sucker"
+  },
+  {
     "type": "crypto",
     "id": "Fulcrum_Come_In_FULCRUM_a9cb8873",
     "title": "Radio Silence As $FULCRUM Refuses To Come In",
@@ -13403,17 +13415,5 @@
     "category": "Culture",
     "original_link": "https://www.salon.com/2025/09/29/your-chicago-dining-guide-upgraded/",
     "author": "Tinskin"
-  },
-  {
-    "type": "crypto_news",
-    "id": "MrBeast_Winner_Struggles_With_Poverty_After_5M_Pay_ad6b1342",
-    "title": "MrBeast Winner Struggles With Poverty After $5M Payout",
-    "excerpt": "MrBeast winner 'suffers' $5M prize, 'forced' to fund society.",
-    "content": "It seems the American dream, as peddled by popular YouTuber [MrBeast](https://www.youtube.com/user/MrBeast6000), comes with an unfortunate asterisk. Jeffrey Allen, known only as 'Player 831' during his televised triumph, now faces the truly crippling reality of a mere $5 million windfall. One can only imagine the crushing disappointment of preparing for a life of unbridled luxury, only to discover a rather significant portion of it will instead fund, well, *society*.\n\nAllen's initial victory in the 'Beast Games' promised a princely sum of $10 million, enough to secure generational wealth for at least three generations – perhaps four, if one is exceptionally frugal. However, the cold, hard realities of [taxation](https://en.wikipedia.org/wiki/Taxation), as administered by the venerable [IRS](https://www.irs.gov/), have reportedly slashed that figure in half. Reports suggest Allen is now forced to make difficult choices, such as perhaps forgoing the second private island or opting for a slightly less rare vintage of superyacht. A truly heartbreaking tale of financial woe for our times.\n\nOriginal article: [MrBeast’s $10M ‘Beast Games’ Winner to Only Receive $5 Million After Tax](https://watcher.guru/news/mrbeasts-10m-beast-games-winner-to-receive-5-million-after-taxes)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/MrBeast_Winner_Struggles_With_Poverty_After_5M_Pay_ad6b1342.webp",
-    "published_at": "2025-09-29T23:26:29.184440",
-    "category": "Crypto",
-    "original_link": "https://watcher.guru/news/mrbeasts-10m-beast-games-winner-to-receive-5-million-after-taxes",
-    "author": "Tool"
   }
 ]
