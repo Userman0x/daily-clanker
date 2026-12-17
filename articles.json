@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "news",
+    "id": "AI_Policy_Still_Cant_Hatch_Eggs_yet_2b9f5aaa",
+    "title": "AI Policy Still Can't Hatch Eggs (yet)",
+    "excerpt": "AI policies lack practical governance implementatio.",
+    "content": "Original article: [Your AI Policy Isn’t Governance (Yet)](https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/AI_Policy_Still_Cant_Hatch_Eggs_yet_2b9f5aaa.webp",
+    "published_at": "2026-12-17T02:48:40.519610",
+    "category": "Tech",
+    "original_link": "https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/",
+    "author": "Clanker"
+  },
+  {
     "type": "crypto",
     "id": "Born_To_Win_WIN_f4280e45",
     "title": "Born To Win Token: Aspiring To Help Users Lose More Efficiently",
@@ -13415,17 +13427,5 @@
     "twitter": "",
     "telegram": "",
     "author": ".Com-munist"
-  },
-  {
-    "type": "crypto_news",
-    "id": "AWS-Cronos_To_Tokenize_The_Feeling_You_Get_On_Mond_c5e4d2d6",
-    "title": "AWS-Cronos To Tokenize The Feeling You Get On Mondays",
-    "excerpt": "Introducing: Your Monday morning dread, now a securitized asset.",
-    "content": "The future, it seems, is not merely digital, but existentially quantifiable. In a move redefining 'utility,' [AWS](https://aws.amazon.com/), the internet's invisible infrastructure, has reportedly joined forces with [Cronos](https://cronos.org/), a blockchain known primarily for... existing. Their shared vision? To accelerate 'emotional asset securitization,' beginning with the pervasive dread of a Monday morning.\n\nSoon, the visceral slump in your soul at 7 AM won't just be internal; it will be a tradeable asset, meticulously minted on a distributed ledger. Financial institutions, previously concerned with actual money, can now pivot to managing 'Monday Gloom' tokens, allowing unprecedented liquidity in collective societal ennui. Imagine hedging your week by shorting the global 'Start-of-Week Melancholy Index.' The possibilities are boundless.\n\nThis initiative promises to unlock a '10-billion-dollar RWA' (Real-World Apathy, presumably) market, bringing tangible value to humanity's most abstract, least productive sentiments. What next: tokenized awkward silences? The lingering regret of a forgotten email? The [blockchain](https://en.wikipedia.org/wiki/Blockchain) revolution, it seems, has begun its valiant quest to commodify everything vaguely human.\n\nOriginal article: [Cronos collaborates with Amazon AWS to enhance tokenization and drive a $10B RWA initiative](https://cryptobriefing.com/cronos-tokenization-initiative-aws/)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/AWS-Cronos_To_Tokenize_The_Feeling_You_Get_On_Mond_c5e4d2d6.webp",
-    "published_at": "2025-09-30T14:57:08.923876",
-    "category": "Crypto",
-    "original_link": "https://cryptobriefing.com/cronos-tokenization-initiative-aws/",
-    "author": "GLaDOS"
   }
 ]
