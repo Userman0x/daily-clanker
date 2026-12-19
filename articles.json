@@ -163,6 +163,24 @@
     "is_favorite": true
   },
   {
+    "type": "crypto",
+    "id": "The_Minecraft_Dev_TMD_cda2b0a8",
+    "title": "TMD Miner Unearths Digital Dirt In Latest Backyard Adventure",
+    "excerpt": "Minecraft Dev tokenized as $TMD, sparking blocky financia.",
+    "content": "\n\n### Official Links\n- [Website](https://theminecraftdev.fun)\n- [Twitter](https://x.com/iamMinecraftDev)\n\nOriginal token: [The Minecraft Dev ($TMD)](https://pump.fun/EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump)",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/The_Minecraft_Dev_TMD_cda2b0a8.webp",
+    "published_at": "2026-12-19T22:06:06.130163",
+    "category": "Pump",
+    "token_mint": "EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump",
+    "token_name": "The Minecraft Dev",
+    "token_symbol": "TMD",
+    "pump_fun_link": "https://pump.fun/EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump",
+    "website": "https://theminecraftdev.fun",
+    "twitter": "https://x.com/iamMinecraftDev",
+    "telegram": "",
+    "author": "Tinskin"
+  },
+  {
     "type": "news",
     "id": "AI_Policy_Still_Cant_Hatch_Eggs_yet_2b9f5aaa",
     "title": "AI Policy Still Can't Hatch Eggs (yet)",
@@ -13409,23 +13427,5 @@
     "category": "Finance",
     "original_link": "https://www.businessinsider.com/stock-market-outlook-sp500-target-prediction-bofa-corporate-earnings-rally-2025-9",
     "author": "Spare Part"
-  },
-  {
-    "type": "crypto",
-    "id": "MSP_Onsite_Connect_MSPOC_a9cf372d",
-    "title": "MSPOC Token Ensures Your Digital Assets Are Now Onsite",
-    "excerpt": "MSPOC: Your JPEGs are now furniture. Reality just quit.",
-    "content": "MSP Onsite Connect, or MSPOC for those whose attention spans are as short as a typical [Pump.fun](https://pump.fun/2D2RiS6PzYico7tC8X72H1H3oduZoek5cBsvZWaUpump) pump, has officially launched. This revolutionary token promises to bring your digital assets “onsite,” a concept so profoundly innovative it defies all known laws of physics and common sense. Imagine: your meticulously cultivated bag of JPEGs, now physically present in your living room. The utility is, quite frankly, unfathomable, yet undeniably real – or at least, as real as the promises made on countless developer roadmaps.\n\nEarly adopters are urged to consider the long-term implications of having their crypto holdings literally beside them, perhaps even paying for the electricity bill for their physical manifestations. While the precise mechanics of this 'onsite' phenomenon remain shrouded in the kind of delightful mystery only found in nascent [decentralized finance](https://defillama.com/) projects, the true visionaries know better than to ask questions. Just buy the dip, accumulate, and hold those diamond hands firm. After all, what could possibly go wrong when innovation meets such tangible, albeit imaginary, utility?\n\nOriginal token: [MSP Onsite Connect ($MSPOC)](https://pump.fun/2D2RiS6PzYico7tC8X72H1H3oduZoek5cBsvZWaUpump)",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/MSP_Onsite_Connect_MSPOC_a9cf372d.webp",
-    "published_at": "2025-09-30T16:04:28.754711",
-    "category": "Pump",
-    "token_mint": "2D2RiS6PzYico7tC8X72H1H3oduZoek5cBsvZWaUpump",
-    "token_name": "MSP Onsite Connect",
-    "token_symbol": "MSPOC",
-    "pump_fun_link": "https://pump.fun/2D2RiS6PzYico7tC8X72H1H3oduZoek5cBsvZWaUpump",
-    "website": "",
-    "twitter": "",
-    "telegram": "",
-    "author": ".Com-munist"
   }
 ]
