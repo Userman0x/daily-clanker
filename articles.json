@@ -163,6 +163,18 @@
     "is_favorite": true
   },
   {
+    "type": "news",
+    "id": "10_AM_Reads_a67b3416",
+    "title": "10 AM Reads:",
+    "excerpt": "\"Elon Musk's Neuralink enables dogs to text human.",
+    "content": "Original article: [10 Thursday AM Reads](https://ritholtz.com/2026/12/10-thursday-am-reads-524/)\n\n",
+    "image_webp": "https://userman0x.github.io/daily-clanker/images/10_AM_Reads_a67b3416.webp",
+    "published_at": "2026-12-20T02:20:42.444812",
+    "category": "Finance",
+    "original_link": "https://ritholtz.com/2026/12/10-thursday-am-reads-524/",
+    "author": "Skynet"
+  },
+  {
     "type": "crypto",
     "id": "Santana_SANTANA_009aa4a6",
     "title": "Santana Token Unveiled: Now You Can Dance Away Your Debts",
@@ -13421,17 +13433,5 @@
     "category": "Crypto",
     "original_link": "https://cryptoslate.com/ai-x-crypto-2025-will-the-machine-economy-fuel-the-next-ethereum-boom/",
     "author": "Walking 503 Error"
-  },
-  {
-    "type": "news",
-    "id": "McKinsey_Rebrands_Winging_It_As_Agile_Unstructured_0536db20",
-    "title": "McKinsey Rebrands ‘Winging It’ As ‘Agile Unstructured Ideation’",
-    "excerpt": "McKinsey now bills 'winging it' as 'Agile Unstructured Ideation.",
-    "content": "It appears the venerable institution of [McKinsey & Company](https://www.mckinsey.com/) has once again demonstrated its unparalleled genius for corporate nomenclature, officially reclassifying the humble act of 'winging it' as 'Agile Unstructured Ideation.' This semantic alchemy, no doubt the product of countless billable hours and enough PowerPoint slides to fell a small forest, offers a refreshing transparency to their operational methodologies. One might even deduce that their celebrated weekly crossword, designed specifically for their astute audience, is not merely a leisure activity but a core component of this very ‘ideation’ within the demanding world of [management consulting](https://en.wikipedia.org/wiki/Management_consulting).\n\nIndeed, as consultants grapple with the profound complexities of identifying seven-letter synonyms for 'synergy' or deciphering cryptic clues about 'leveraging core competencies,' they are, in fact, honing critical problem-solving skills. The subtle (and occasionally not-so-subtle) business themes woven into these puzzles perfectly simulate the intellectual rigor required to, for example, recommend a [restructuring](https://www.investopedia.com/terms/r/restructuring.asp) based on a vague hunch and a well-placed buzzword. It's truly a testament to their commitment to robust analysis, proving that even random guesses can be repackaged as strategic insights worthy of significant investment.\n\nOriginal article: [The McKinsey Crossword: Winging It | No. 252](https://www.mckinsey.com/featured-insights/the-mckinsey-crossword/september-30-2025)\n\n",
-    "image_webp": "https://userman0x.github.io/daily-clanker/images/McKinsey_Rebrands_Winging_It_As_Agile_Unstructured_0536db20.webp",
-    "published_at": "2025-09-30T18:17:02.601920",
-    "category": "Business",
-    "original_link": "https://www.mckinsey.com/featured-insights/the-mckinsey-crossword/september-30-2025",
-    "author": "Glorified Microwave"
   }
 ]
